@@ -1,7 +1,7 @@
 {
   "name": "mern-setup-demo",
   "version": "1.0.0",
-  "description": "",
+  "description": "This project demonstrates a simple Express.js server as part of MERN Stack Experiment 1.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -10,5 +10,13 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chougulesakshi301/mern-setup-demo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chougulesakshi301/mern-setup-demo/issues"
+  },
+  "homepage": "https://github.com/chougulesakshi301/mern-setup-demo#readme"
 }
